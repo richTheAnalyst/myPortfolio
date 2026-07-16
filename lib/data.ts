@@ -64,7 +64,7 @@ export const projects: Project[] = [
       "An ecommence and rental site for chafing dishes and other occasional aparatus",
     tech: ["Nextjs", "Tailwind", "PostgreSQL"],
     githubUrl: "https://github.com/richTheAnalyst/xxshop",
-    liveUrl: "#",
+    liveUrl: "https://xxshop-ina6ondvn-richtheanalysts-projects.vercel.app/",
     status: "shipped",
     featured: true,
   },

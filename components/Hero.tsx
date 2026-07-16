@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { profile } from "@/lib/data";
-import { ArrowDown, Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Mail, Twitter, TerminalSquare, Minus, Square, X } from "lucide-react";
 
 const COMMAND = "whoami --verbose";
 
@@ -116,48 +116,89 @@ export default function Hero() {
         </div>
 
         {/* Right: terminal window */}
-        <div className="animate-float">
-          <div className="overflow-hidden rounded-xl border border-ink-border bg-ink-surface shadow-[0_0_60px_-15px_rgba(124,156,255,0.15)]">
-            <div className="flex items-center gap-1.5 border-b border-ink-border bg-ink-card px-4 py-2.5">
-              <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
-              <span className="ml-3 font-mono text-xs text-text-faint">
-                zsh — 80×24
-              </span>
-            </div>
-            <div className="min-h-[220px] px-5 py-5 font-mono text-[13px] leading-relaxed">
-              <p className="text-text-muted">
-                <span className="text-mint">
-                  {profile.name.split(" ")[0].toLowerCase()}
+         <div className="animate-float">
+          <div className="overflow-hidden rounded-lg border border-[#3a3a3a] bg-black shadow-[0_0_60px_-15px_rgba(124,156,255,0.15)]">
+            {/* Windows-style title bar */}
+            <div className="flex items-center justify-between bg-[#0c0c0c] pl-3 pr-0">
+              <div className="flex items-center gap-2 py-2">
+                <TerminalSquare size={14} className="text-text-faint" />
+                <span className="font-mono text-xs text-[#cccccc]">
+                  MINGW64:/c/Users/
+                  {profile.name.split(" ")[0].toLowerCase()}/portfolio
                 </span>
-                <span className="text-text-faint">@portfolio</span>
-                <span className="text-text-faint">:~$</span>{" "}
-                <span className="text-text">{typed}</span>
-                <span className="animate-caret text-accent">▍</span>
+              </div>
+              <div className="flex h-full items-stretch">
+                <button
+                  type="button"
+                  tabIndex={-1}
+                  aria-label="Minimize"
+                  className="flex w-11 items-center justify-center text-[#cccccc] transition-colors hover:bg-[#2b2b2b]"
+                >
+                  <Minus size={14} />
+                </button>
+                <button
+                  type="button"
+                  tabIndex={-1}
+                  aria-label="Maximize"
+                  className="flex w-11 items-center justify-center text-[#cccccc] transition-colors hover:bg-[#2b2b2b]"
+                >
+                  <Square size={11} />
+                </button>
+                <button
+                  type="button"
+                  tabIndex={-1}
+                  aria-label="Close"
+                  className="flex w-11 items-center justify-center text-[#cccccc] transition-colors hover:bg-[#e81123] hover:text-white"
+                >
+                  <X size={15} />
+                </button>
+              </div>
+            </div>
+
+            {/* Terminal body */}
+            <div className="min-h-[220px] px-4 py-4 font-mono text-[13px] leading-relaxed">
+              <p className="text-[#dcdcdc]">
+                <span className="font-semibold text-[#16c60c]">
+                  {profile.name.split(" ")[0]}@
+                  {profile.name.split(" ")[0].toUpperCase()}-PC
+                </span>{" "}
+                <span className="text-[#cccccc]">MINGW64</span>{" "}
+                <span className="font-semibold text-[#3b78ff]">
+                  ~/portfolio
+                </span>{" "}
+                <span className="text-[#d7ba7d]">(main)</span>
+              </p>
+              <p className="mt-0.5 text-[#dcdcdc]">
+                <span className="text-[#16c60c]">$</span>{" "}
+                <span className="text-white">{typed}</span>
+                <span className="animate-caret text-[#dcdcdc]">▍</span>
               </p>
 
               {showOutput && (
-                <div className="mt-3 animate-fade-up space-y-1 text-text-muted">
+                <div className="mt-3 animate-fade-up space-y-1 text-[#cccccc]">
                   <p>
-                    <span className="text-accent-soft">name:</span>{" "}
+                    <span className="text-[#3b78ff]">name:</span>{" "}
                     {profile.name}
                   </p>
                   <p>
-                    <span className="text-accent-soft">role:</span>{" "}
+                    <span className="text-[#3b78ff]">role:</span>{" "}
                     {profile.role}
                   </p>
                   <p>
-                    <span className="text-accent-soft">status:</span>{" "}
+                    <span className="text-[#3b78ff]">status:</span>{" "}
                     {profile.subtitle}
                   </p>
                   <p>
-                    <span className="text-accent-soft">location:</span>{" "}
+                    <span className="text-[#3b78ff]">location:</span>{" "}
                     {profile.location}
                   </p>
                   <p>
-                    <span className="text-accent-soft">focus:</span> web
-                    apps, clean UI, solid backends
+                    <span className="text-[#3b78ff]">focus:</span> web apps,
+                    clean UI, solid backends
+                  </p>
+                  <p className="mt-2 text-[#dcdcdc]">
+                    <span className="text-[#16c60c]">$</span>{" "}
+                    <span className="animate-caret text-[#dcdcdc]">▍</span>
                   </p>
                 </div>
               )}

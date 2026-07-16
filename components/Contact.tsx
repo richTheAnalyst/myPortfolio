@@ -13,10 +13,10 @@ export default function Contact() {
       <Reveal delay={100}>
         <div className="mt-8 overflow-hidden rounded-xl border border-ink-border bg-ink-surface">
           <div className="flex items-center gap-2 border-b border-ink-border bg-ink-card px-4 py-2.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
-            <span className="ml-3 font-mono text-xs text-text-faint">
+ <span className="font-mono text-xs text-[#cccccc]">
+                  MINGW64:/c/Users/
+                  {profile.name.split(" ")[0].toLowerCase()}/portfolio
+                </span>            <span className="ml-3 font-mono text-xs text-text-faint">
               contact.sh
             </span>
           </div>
