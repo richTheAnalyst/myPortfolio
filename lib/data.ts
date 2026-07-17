@@ -20,7 +20,7 @@ opportunities where I can keep learning and ship real things.`,
   resumeUrl: "https://docs.google.com/document/d/1GhT4BzFT4C7eI7M0yV4qOk7_kqDAY3D-_8rPzjMtmxk/edit?usp=sharing", // link to your PDF resume
   socials: {
     github: "https://github.com/richTheAnalyst",
-    linkedin: "https://linkedin.com/in/yourusername",
+    linkedin: "https://www.linkedin.com/in/richard-kodah-726989304/",
     twitter: "https://x.com/yourusername",
   },
   availableForWork: true,
