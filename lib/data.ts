@@ -108,10 +108,10 @@ export const timeline: LogEntry[] = [
   },
   {
     date: "2025",
-    title: "Industrial Attachment — Software Developer Intern",
-    place: "Npontu Technologies",
+    title: "Industrial Attachment — Learning new Technologies",
+    place: "ATU Virtual Internship",
     detail:
-      "Interned with the Platforms development team in Npontu Technologies, featured in the Hollad Asomdwe web app",
+      "Interned with the ATU virtual internship team learning new technologies suchs flutterflow,wordpress,etc.",
     tag: "work",
   },
   {
@@ -124,18 +124,11 @@ export const timeline: LogEntry[] = [
   },
   {
     date: "2023",
-    title: "HND in Computer Science — Completed",
+    title: "HND in Computer Science",
     place: "Accra Technical Univeristy",
     detail:
       "Got admitted into Accra Technical University to study Computer Science",
     tag: "education",
   },
-  /* {
-    date: "2022",
-    title: "1st Place — Inter-Department Hackathon",
-    place: "Accra Polytechnic",
-    detail:
-      "Built a queue-management app for the school clinic with a team of three in 24 hours.",
-    tag: "achievement",
-  }, */
+  
 ];
