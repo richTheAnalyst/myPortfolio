@@ -99,35 +99,43 @@ export type LogEntry = {
 
 export const timeline: LogEntry[] = [
   {
-    date: "2024 — Present",
+    date: "2026 — Present",
     title: "Final Year, HND Computer Science",
     place: "Accra Polytechnic",
     detail:
-      "Specializing in software engineering and web development. Final project: a full-stack campus resource-sharing platform.",
+      "Specializing in software engineering and web development. Final project: Academic management and performance tracking system as a PWA",
     tag: "education",
   },
   {
-    date: "2023",
+    date: "2025",
     title: "Industrial Attachment — Software Developer Intern",
-    place: "Placeholder Tech Ltd.",
+    place: "Npontu Technologies",
     detail:
-      "Worked on internal tooling with React and Node.js, and contributed to API development for a customer-facing dashboard.",
+      "Interned with the Platforms development team in Npontu Technologies, featured in the Hollad Asomdwe web app",
     tag: "work",
   },
   {
-    date: "2022",
-    title: "ND in Computer Science — Completed",
-    place: "Accra Polytechnic",
+    date: "2024",
+    title: "Industrial Attachment — Software Developer Intern",
+    place: "Npontu Technologies",
     detail:
-      "Graduated with distinction. Coursework in data structures, algorithms, databases, and object-oriented programming.",
-    tag: "education",
+      "Interned with the Platforms development team in Npontu Technologies, featured in the Hollad Asomdwe web app",
+    tag: "work",
   },
   {
+    date: "2023",
+    title: "HND in Computer Science — Completed",
+    place: "Accra Technical Univeristy",
+    detail:
+      "Got admitted into Accra Technical University to study Computer Science",
+    tag: "education",
+  },
+  /* {
     date: "2022",
     title: "1st Place — Inter-Department Hackathon",
     place: "Accra Polytechnic",
     detail:
       "Built a queue-management app for the school clinic with a team of three in 24 hours.",
     tag: "achievement",
-  },
+  }, */
 ];
