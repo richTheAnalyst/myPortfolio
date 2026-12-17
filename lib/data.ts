@@ -7,15 +7,11 @@
 export const profile = {
   name: "RICHARD KODAH",
   role: "Computer Science Student",
-  subtitle: "HND Final Year · Software Engineering",
+  subtitle: "NSS · DATA SCIENCE/AI",
   location: "Accra, Ghana",
   tagline:
     "I plan, Engineer, Design, Build, Deploy and maintain. ",
-  bio: `I'm a final-year HND Computer Science student with a focus on software engineering
-   and problem solving. I like turning rough ideas into working
-software, and I'm most comfortable in the space between a clear UI and a
-well-structured backend. Currently looking for internship / entry-level
-opportunities where I can keep learning and ship real things.`,
+  bio: `A NATIONAL SERVICE PERSONAL AT TOP CAPITAL GROUP(COMMUNICATIONS DEPARTMENT), i generate and plan ideas then build fast with AI tools. Currently studing DATA SCIENCE/AI ENGINEERING`,
   email: "richardkodah2003@gmail.com",
   resumeUrl: "https://docs.google.com/document/d/1GhT4BzFT4C7eI7M0yV4qOk7_kqDAY3D-_8rPzjMtmxk/edit?usp=sharing", // link to your PDF resume
   socials: {
@@ -27,11 +23,11 @@ opportunities where I can keep learning and ship real things.`,
 };
 
 export const skills = {
-  Languages: ["JavaScript", "TypeScript", "Python", "Java", "SQL"],
+  Languages: ["JavaScript", "Python", "SQL"],
   "Frontend": ["React", "Next.js", "Tailwind CSS", "HTML5 / CSS3"],
   "Backend": ["Node.js", "Express", "REST APIs","Nestjs", "Laravel"],
-  "Databases": ["MongoDB", "MySQL", "PostgreSQL"],
-  "Tools": ["Git & GitHub", "Docker", "Linux", "Figma", "Postman"],
+  "Databases": [ "MySQL", "PostgreSQL"],
+  "Tools": ["Git & GitHub", "Docker", "Figma","stitch.google", "googleflow"]
 };
 
 export type Project = {
@@ -47,24 +43,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "taskflow",
-    name: "ACADEMIC MANAGEMENT AND PERFORMANCE TRACKING SYSTEM",
+    slug: "search-validate-send-track",
+    name: "OMNI MODEL",
     description:
-      "An academic mangement and performacne tracking system with comprehansive auditing for educational institutions",
-    tech: ["Nestjs", "React & vite", "PrismaORM & NEON", "Tailwind"],
-    githubUrl: "https://github.com/richTheAnalyst/maais-frontend",
-    liveUrl: "https://maais-frontend.vercel.app/",
+      "A business development client search app used to search for businesses based on location and industry type, draft email letters, follow up letters, proposals, send to clients, then track conversations",
+    tech: ["python", "React","openRouter","Neon","docker"],
+    githubUrl: "https://github.com/richTheAnalyst/omni-model",
+    liveUrl: "https://omni-model.vercel.app/",
     status: "shipped",
     featured: true,
   },
   {
-    slug: "campusconnect",
-    name: "sunnyLinkRentals",
+    slug: "post-interview-recruite-track",
+    name: "ttr-talenthub",
     description:
-      "An ecommence and rental site for chafing dishes and other occasional aparatus",
-    tech: ["Nextjs", "Tailwind", "PostgreSQL"],
-    githubUrl: "https://github.com/richTheAnalyst/xxshop",
-    liveUrl: "https://xxshop-ina6ondvn-richtheanalysts-projects.vercel.app/",
+      "A job search and recruitment platform for TOP TALENT RESOURCES, a company under TOP CAPITAL GROUP",
+    tech: ["Laravel", "bladeTemplates", "Neon",'openRouter',"docker"],
+    githubUrl: "https://github.com/richTheAnalyst/ttr-talenthub",
+    liveUrl: "https://ttr-talenthub.onrender.com/",
     status: "shipped",
     featured: true,
   },
