@@ -46,10 +46,21 @@ export const projects: Project[] = [
     slug: "search-validate-send-track",
     name: "OMNI MODEL",
     description:
-      "A business development client search app used to search for businesses based on location and industry type, draft email letters, follow up letters, proposals, send to clients, then track conversations",
+      "A business development client search app used to search for businesses based on location and industry type, draft email letters, follow up letters, proposals, send to clients, then track conversations. THIS IS THE DEMO",
     tech: ["python", "React","openRouter","Neon","docker"],
     githubUrl: "https://github.com/richTheAnalyst/omni-model",
     liveUrl: "https://omni-model.vercel.app/",
+    status: "shipped",
+    featured: true,
+  },
+  {
+    slug: "search-validate-send-track",
+    name: "OMNI MODEL",
+    description:
+      "A business development client search app used to search for businesses based on location and industry type, draft email letters, follow up letters, proposals, send to clients, then track conversations. THIS IS THE MAIN IN HOUSE APP WITH EXTENDED AI FEATURES",
+    tech: ["python", "React","openRouter","Neon","docker"],
+    githubUrl: "https://github.com/richTheAnalyst/omni-model",
+    liveUrl: "https://omni-model-tcg.vercel.app/",
     status: "shipped",
     featured: true,
   },
@@ -64,6 +75,7 @@ export const projects: Project[] = [
     status: "shipped",
     featured: true,
   },
+  
   /*{
     slug: "pixelsort",
     name: "pixelsort",
