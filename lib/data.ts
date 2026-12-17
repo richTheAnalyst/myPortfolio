@@ -27,7 +27,7 @@ export const skills = {
   "Frontend": ["React", "Next.js", "Tailwind CSS", "HTML5 / CSS3"],
   "Backend": ["Node.js", "Express", "REST APIs","Nestjs", "Laravel"],
   "Databases": [ "MySQL", "PostgreSQL"],
-  "Tools": ["Git & GitHub", "Docker", "Figma","stitch.google", "googleflow"]
+  "Tools": ["Git & GitHub", "Docker", "Figma","stitch.google", "googleflow",".........."]
 };
 
 export type Project = {
@@ -90,17 +90,17 @@ export type LogEntry = {
   title: string;
   place: string;
   detail: string;
-  tag: "education" | "work" | "achievement";
+  tag: "education" | "work" | "achievement"|"service";
 };
 
 export const timeline: LogEntry[] = [
   {
     date: "2026 — Present",
-    title: "Final Year, HND Computer Science",
-    place: "Accra Polytechnic",
+    title: "NATIONAL SERVICE PERSONEL, HND Computer Science",
+    place: "TOP CAPITAL ROU",
     detail:
-      "Specializing in software engineering and web development. Final project: Academic management and performance tracking system as a PWA",
-    tag: "education",
+      "",
+    tag: "service",
   },
   {
     date: "2025",
